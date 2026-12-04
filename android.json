@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.8",
-  "notes": "Captions in noisy places are much better: no more skipped speech, and words Cutline isn't sure of are kept and marked for you to check. New Studio engine for the most accurate captions (slower). New 3-month Pro plan.",
+  "versionCode": 9,
+  "versionName": "1.1.9",
+  "notes": "A cleaner, smaller editor: the video stays big while you edit, tools are sorted into tidy groups, text and stickers show their length and can be split, and a short tour shows you around.",
   "apk": "https://raw.githubusercontent.com/us-crypto/cutline-updates/main/Cutline.apk",
-  "sha256": "196b3f42eab491eb49527d4ed80df5965c2c1603cc3b5d68a7270d1d219aafd5"
+  "sha256": "922a8c9a6ebf53e4e6a036e328f277735cac065c2bc8e53b89966e6b8da51c60"
 }
